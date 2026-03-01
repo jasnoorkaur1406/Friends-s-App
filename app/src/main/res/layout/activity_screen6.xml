@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#C5CAE9">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card4"
+        android:layout_width="300dp"
+        android:layout_height="500dp"
+        app:cardBackgroundColor="#FFFFFF"
+        android:layout_centerInParent="true"
+        app:cardCornerRadius="20dp">
+
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager4"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center_horizontal"
+            />
+
+        <com.google.android.material.tabs.TabLayout
+            android:id="@+id/tabLayout4"
+            android:layout_width="wrap_content"
+            android:layout_height="10dp"
+            android:layout_marginTop="220dp"
+            android:layout_gravity="center_horizontal"
+            android:layout_marginBottom="20dp"
+            android:background="#00FFFFFF"
+            app:tabBackground="@drawable/tab_selector"
+            app:tabMaxWidth="10dp"
+            app:tabIndicatorHeight="0dp"
+            />
+        <TextView
+            android:id="@+id/txt4"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:gravity="center"
+            android:textStyle="bold"
+            android:padding="15dp"
+            android:text="ਇਹ ਹੈ ਬਨਪ੍ਰੀਤ ਕੌਰ-\n ਮੇਰੀ ਬਚਪਨ ਦੀ ਸਹੇਲੀ।​ Unfortunately ਇਹ ਹੁਣ ਸਾਡੇ ਵਿਚਕਾਰ ਨਹੀਂ ਹੈ। ਇਹਦੇ ਲਈ ਸਿਰਫ ਇਹੀ ਕਿਹਣਾ ਚਾਹੁੰਗੀ ਕਿ ਇਹ ਮੇਰੀ ਜ਼ਿੰਦਗੀ ਦਾ ਉਹ ਖ਼ੂਬਸੂਰਤ ਹਿੱਸਾ ਸੀ  ਜਿਸਨੂੰ ਮੈਂ ਕਦੇ ਵੀ ਭੁਲਾਉਣਾ ਨਹੀਂ ਚਾਹੁੰਦੀ।"
+            android:textColor="@color/black"
+            android:textSize="20sp"
+            android:layout_marginBottom="30dp"
+            />
+
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>

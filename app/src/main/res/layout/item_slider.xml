@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+
+<!--views nu ik duje upr stack krna c-->
+
+<!--speciality of frame layout-->
+<!--1. children overlay ho jnde mtlb ik de upr ik-->
+<!--2. background img ya text button easily rkh skde-->
+
+<FrameLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent">
+
+<!--screen te image lani c tah kita te id v diti aa tah jo java access kr ske-->
+    <ImageView
+        android:id="@+id/imageView"
+        android:layout_width="match_parent"
+        android:layout_height="match_parent"
+
+         />
+</FrameLayout>

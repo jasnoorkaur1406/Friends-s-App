@@ -1,0 +1,59 @@
+<?xml version="1.0" encoding="utf-8"?>
+
+<RelativeLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="#D1C4E9">
+
+    <androidx.cardview.widget.CardView
+        android:id="@+id/card"
+        android:layout_width="300dp"
+        android:layout_height="500dp"
+        app:cardBackgroundColor="#FFFFFF"
+        android:layout_centerInParent="true"
+        app:cardCornerRadius="20dp">
+
+<!-- jd sanu multiple images swipe krne hunde sanu horizontal swipe, har swipe te nva page,smooth animation chahidi hundi -->
+<!-- eh sb recyclerView te swipe behaviour nal milda te isda dona ik ready version aa viewPager2  -->
+<!--        Viewpager2 = ready made swipe engine i.e. swipe handle krda-->
+
+        <androidx.viewpager2.widget.ViewPager2
+            android:id="@+id/viewPager"
+            android:layout_width="200dp"
+            android:layout_height="200dp"
+            android:layout_marginTop="10dp"
+            android:layout_gravity="center_horizontal"
+        />
+
+<!-- user swipe kre pr usnu pta hove ki m kehde page te hnn iss dots ya indicator chahide c  -->
+<!-- tab layout position show krda te indicator nu move kranda-->
+
+     <com.google.android.material.tabs.TabLayout
+        android:id="@+id/tabLayout"
+        android:layout_width="wrap_content"
+        android:layout_height="10dp"
+        android:layout_marginTop="220dp"
+        android:layout_gravity="center_horizontal"
+        android:layout_marginBottom="20dp"
+        android:background="#00FFFFFF"
+        app:tabBackground="@drawable/tab_selector"
+        app:tabMaxWidth="10dp"
+        app:tabIndicatorHeight="0dp"
+     />
+        <TextView
+            android:id="@+id/txt"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_gravity="bottom"
+            android:gravity="center"
+            android:padding="15dp"
+            android:textStyle="bold"
+            android:text="​ਮਿਲੋ ਸੁਮਨਪ੍ਰੀਤ ਕੌਰ ਢੀਂਡਸਾ ਨੂੰ-\n ਉਹ ਸ਼ਖਸ ਜੋ ਮੈਨੂੰ ਦੂਜੇ ਸਮੈਸਟਰ ਵਿੱਚ ਮਿਲੀ ਸੀ। ਉਸ ਦਿਨ ਤੋਂ ਬਾਅਦ ਮੇਰੀ ਜ਼ਿੰਦਗੀ ਵਿੱਚ ਕਹਾਣੀਆਂ ਦੀ ਕੋਈ ਘਾਟ ਨਹੀਂ ਰਹੀ। ਜੇ ਮੈਂ ਇਹਦੇ ਨਾਲ ਹਾਂ, ਤਾਂ bore ਹੋਣਾ ਤਾਂ possible ਨੀ। ​ਗੱਲਾਂ ਤਾਂ ਬਹੁਤ ਨੇ, ਪਰ ਜੇ ਇੱਕ ਤਾਰੀਫ਼ ਨਾਲ ਗੱਲ ਖ਼ਤਮ ਕਰਨੀ ਹੋਵੇ... ਤਾਂ ਇਹ ਕਹਾਂਗੀ ਕਿ ਇਹਦੀਆਂ ਅੱਖਾਂ ਬਹੁਤ ਸੋਹਣੀਆਂ ਨੇ।"
+            android:textColor="@color/black"
+            android:textSize="18sp"
+            android:layout_marginBottom="30dp"
+        />
+
+    </androidx.cardview.widget.CardView>
+</RelativeLayout>
