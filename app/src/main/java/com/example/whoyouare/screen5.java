@@ -1,5 +1,6 @@
 package com.example.whoyouare;
 
+import android.media.MediaPlayer;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -16,7 +17,7 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class screen5 extends AppCompatActivity {
-
+    MediaPlayer player;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
@@ -38,5 +39,12 @@ public class screen5 extends AppCompatActivity {
         new TabLayoutMediator(tb3, vp3, (tab, position) -> {
 
         }).attach();
+
+        player=MediaPlayer.create(this,R.raw.funny);
+        player.start();
+    }
+    public void onBackPressed() {
+        super.onBackPressed();
+        player.stop();
     }
 }

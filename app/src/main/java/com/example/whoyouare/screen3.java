@@ -1,5 +1,6 @@
 package com.example.whoyouare;
 
+import android.media.MediaPlayer;
 import android.os.Bundle;
 
 import androidx.activity.EdgeToEdge;
@@ -16,13 +17,15 @@ import java.util.ArrayList;
 import java.util.List;
 
 public class screen3 extends AppCompatActivity {
+
+    MediaPlayer player;
     @Override
     protected void onCreate(Bundle savedInstanceState) {
         super.onCreate(savedInstanceState);
         setContentView(R.layout.activity_screen3);
 
         ViewPager2 viewPager2 = findViewById(R.id.viewPager);
-        TabLayout tabLayout = findViewById(R.id.tabLayout); // Hun 'tl' ID show hovegi
+        TabLayout tabLayout = findViewById(R.id.tabLayout);
 
         List<Integer> imageList = new ArrayList<>();
         imageList.add(R.drawable.suman1);
@@ -38,6 +41,14 @@ public class screen3 extends AppCompatActivity {
         new TabLayoutMediator(tabLayout, viewPager2, (tab, position) -> {
             // Dots apne aap bann jange
         }).attach();
+
+
+        player=MediaPlayer.create(this,R.raw.funny);
+        player.start();
+    }
+    public void onBackPressed() {
+        super.onBackPressed();
+        player.stop();
     }
 }
 
